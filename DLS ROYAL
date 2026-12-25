@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a35">
+<title>DLS ROYAL | پادشاهی فوتبال</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1224;color:#f7f8fc;font-family:Tahoma,Arial,sans-serif}
+header{height:72px;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;background:#101a35;border-bottom:1px solid #293858}
+.logo{font-size:23px;font-weight:bold;color:#e5b84b}
+nav a{color:#dce4f3;text-decoration:none;margin:0 9px;font-size:13px}
+.hero{padding:65px 7%;min-height:340px;background:linear-gradient(90deg,rgba(8,15,32,.92),rgba(8,15,32,.5)),url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center}
+.hero-content{max-width:570px}
+.tag{color:#e5b84b;font-size:13px;letter-spacing:2px}
+h1{font-size:clamp(32px,6vw,54px);margin:18px 0}
+.hero p{color:#d1d9e8;line-height:2}
+.btn{display:inline-block;background:#e5b84b;color:#101a35;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:12px}
+.btn2{display:inline-block;border:1px solid #7183a5;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;margin:12px 8px 0 0}
+.container{width:90%;max-width:1100px;margin:35px auto}
+.section-title{font-size:22px;margin-bottom:20px}
+.section-title span{color:#e5b84b}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#15213b;border:1px solid #283957;border-radius:13px;padding:20px}
+.number{font-size:30px;color:#e5b84b;font-weight:bold}
+.muted{color:#aab8d0;font-size:13px}
+.match{display:flex;justify-content:space-between;align-items:center;text-align:center;gap:12px}
+.team{flex:1}
+.vs{font-size:22px;color:#e5b84b;font-weight:bold}
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.news-item{padding:14px 0;border-bottom:1px solid #34415a;line-height:1.8}
+.news-item:last-child{border:0}
+.news-item b{color:#f2c65c}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:13px 8px;text-align:center;border-bottom:1px solid #34415a}
+th{color:#e5b84b}
+.champion{display:none;text-align:center;background:linear-gradient(135deg,#342b18,#182541);border:1px solid #94732e}
+footer{text-align:center;padding:30px;color:#8f9db6;border-top:1px solid #283957;margin-top:45px}
+@media(max-width:700px){
+nav{display:none}
+.stats{grid-template-columns:repeat(2,1fr)}
+.grid{grid-template-columns:1fr}
+.hero{min-height:360px;padding:45px 6%}
+.container{width:92%}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">👑 DLS ROYAL</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#matches">مسابقات</a>
+  <a href="#table">جدول</a>
+  <a href="#news">اخبار</a>
+ </nav>
+ <a class="btn" href="#matches">ورود به لیگ</a>
+</header>
+
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">THE KINGDOM OF FOOTBALL</div>
+  <h1>تاج برای بهترین بازیکن است!</h1>
+  <p>به دنیای رقابت، افتخار و قهرمانی در DLS ROYAL خوش آمدید. اینجا بهترین بازیکنان برای رسیدن به تاج فوتبال رقابت می‌کنند.</p>
+  <a class="btn" href="#matches">مشاهده مسابقات</a>
+  <a class="btn2" href="#table">جدول لیگ</a>
+ </div>
+</section>
+
+<main class="container">
+ <section class="stats">
+  <div class="card"><div class="number">100</div><div class="muted">ظرفیت بازیکنان</div></div>
+  <div class="card"><div class="number">497</div><div class="muted">کل مسابقات فصل</div></div>
+  <div class="card"><div class="number">10</div><div class="muted">گروه مرحله اول</div></div>
+  <div class="card"><div class="number">01</div><div class="muted">فصل اول</div></div>
+ </section>
+
+ <section class="container" id="matches">
+  <h2 class="section-title">⚽ مرکز <span>مسابقات</span></h2>
+  <div class="card">
+   <div class="muted">نمونه نمایشی مسابقه</div>
+
+ <section class="container" id="table">
+  <h2 class="section-title">👑 برترین <span>بازیکنان</span></h2>
+  <div class="card">
+   <p class="muted">جدول رسمی پس از ثبت و تأیید نتایج مسابقات فعال می‌شود.</p>
+   <table>
+    <tr><th>رتبه</th><th>بازیکن</th><th>بازی</th><th>امتیاز</th></tr>
+    <tr><td>—</td><td>هنوز بازیکنی ثبت نشده</td><td>—</td><td>—</td></tr>
+   </table>
+  </div>
+ </section>
+
+ <section class="card champion" id="champion">
+  <h2>👑 قهرمان فصل</h2>
+  <p>اطلاعات قهرمان پس از پایان فصل نمایش داده می‌شود.</p>
+ </section>
+</main>
+
+<footer>
+ <div class="logo">DLS ROYAL</div>
+ <p>THE KINGDOM OF FOOTBALL</p>
+ <p>یک لیگ مستقل و غیررسمی برای علاقه‌مندان Dream League Soccer</p>
+ <small>© DLS ROYAL</small>
+</footer>
+</body>
+</html>
